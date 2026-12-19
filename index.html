@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Кабинет покупателя · Снабис</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/logo.svg">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <a href="#order" class="brand"><img src="assets/logo.svg" alt="" width="35" height="38">Снабис</a>
+      <nav aria-label="Разделы кабинета">
+        <a href="#orders" id="ordersLink"><span data-icon="layers"></span>Заявки</a>
+        <a href="#documents" id="docsLink"><span data-icon="file"></span>Документы</a>
+      </nav>
+      <button id="profile" aria-label="Реквизиты покупателя" aria-haspopup="dialog">
+        <span class="building" data-icon="building"></span>
+        <span id="buyer"></span><span data-icon="down"></span>
+      </button>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="titlebar">
+      <div class="title">
+        <h1 tabindex="-1">Заявка</h1>
+        <button id="copy" title="Скопировать номер" aria-label="Скопировать номер заявки" data-icon="copy"></button>
+        <span class="badge" id="status"></span>
+      </div>
+      <button id="demo" aria-haspopup="dialog"><span data-icon="sliders"></span>Демо-сценарий<span data-icon="down"></span></button>
+    </div>
+    <div id="content" aria-live="polite">Загружаем заявку…</div>
+  </main>
+  <footer class="wrap"><span>Снабис · Кабинет покупателя</span><span>Учебные данные. Счёт не предназначен для оплаты.</span></footer>
+  <dialog aria-labelledby="dialogTitle">
+    <div class="modalHead"><h2 id="dialogTitle"></h2><button aria-label="Закрыть" data-icon="close" id="close"></button></div>
+    <div id="modalBody"></div>
+  </dialog>
+  <div role="status" id="notice"></div>
+</body>
+</html>
